@@ -1,0 +1,32 @@
+[
+  {
+    "city": "Toronto",
+    "timestamp": "2026-12-07T18:20:40.721298",
+    "incident_count": 653,
+    "congestion_index": 65.3
+  },
+  {
+    "city": "New York",
+    "timestamp": "2026-12-07T18:20:40.905086",
+    "incident_count": 707,
+    "congestion_index": 70.7
+  },
+  {
+    "city": "London",
+    "timestamp": "2026-12-07T18:20:41.092152",
+    "incident_count": 1388,
+    "congestion_index": 100
+  },
+  {
+    "city": "Mumbai",
+    "timestamp": "2026-12-07T18:20:41.294070",
+    "incident_count": 209,
+    "congestion_index": 20.9
+  },
+  {
+    "city": "Tokyo",
+    "timestamp": "2026-12-07T18:20:41.479885",
+    "incident_count": 0,
+    "congestion_index": 0.0
+  }
+]
