@@ -1,0 +1,52 @@
+[
+  {
+    "city": "Toronto",
+    "timestamp": "2026-12-16T01:52:20.059579",
+    "temp_c": 1.61,
+    "feels_like_c": -2.38,
+    "humidity_pct": 78,
+    "wind_speed_mps": 4.12,
+    "rain_1h_mm": 0,
+    "weather_stress_score": 30
+  },
+  {
+    "city": "New York",
+    "timestamp": "2026-12-16T01:52:20.085124",
+    "temp_c": 13.44,
+    "feels_like_c": 13.32,
+    "humidity_pct": 95,
+    "wind_speed_mps": 5.66,
+    "rain_1h_mm": 1.53,
+    "weather_stress_score": 10
+  },
+  {
+    "city": "London",
+    "timestamp": "2026-12-16T01:52:20.108567",
+    "temp_c": 12.55,
+    "feels_like_c": 12.08,
+    "humidity_pct": 85,
+    "wind_speed_mps": 6,
+    "rain_1h_mm": 0,
+    "weather_stress_score": 0
+  },
+  {
+    "city": "Mumbai",
+    "timestamp": "2026-12-16T01:52:20.141123",
+    "temp_c": 24,
+    "feels_like_c": 24.02,
+    "humidity_pct": 60,
+    "wind_speed_mps": 1.54,
+    "rain_1h_mm": 0,
+    "weather_stress_score": 0
+  },
+  {
+    "city": "Tokyo",
+    "timestamp": "2026-12-16T01:52:20.169733",
+    "temp_c": 7.73,
+    "feels_like_c": 6.49,
+    "humidity_pct": 66,
+    "wind_speed_mps": 2.06,
+    "rain_1h_mm": 0,
+    "weather_stress_score": 0
+  }
+]
