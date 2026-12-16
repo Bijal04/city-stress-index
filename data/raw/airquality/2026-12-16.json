@@ -1,23 +1,23 @@
 [
   {
     "city": "Toronto",
-    "timestamp": "2026-12-16T01:52:15.158052",
-    "avg_pm25": 3.5,
-    "avg_no2": 0.01,
+    "timestamp": "2026-12-16T16:39:28.648580",
+    "avg_pm25": 3.9,
+    "avg_no2": 0.02,
     "aqi_estimate": 50,
     "source": "api"
   },
   {
     "city": "New York",
-    "timestamp": "2026-12-16T01:52:16.600766",
-    "avg_pm25": 7.88,
+    "timestamp": "2026-12-16T16:39:29.745193",
+    "avg_pm25": 56.78,
     "avg_no2": null,
-    "aqi_estimate": 50,
+    "aqi_estimate": 200,
     "source": "api"
   },
   {
     "city": "London",
-    "timestamp": "2026-12-16T01:52:17.750955",
+    "timestamp": "2026-12-16T16:39:30.790165",
     "avg_pm25": 5.4,
     "avg_no2": 40.26,
     "aqi_estimate": 50,
@@ -25,17 +25,17 @@
   },
   {
     "city": "Mumbai",
-    "timestamp": "2026-12-16T01:52:18.873161",
-    "avg_pm25": 50.08,
-    "avg_no2": 13.15,
-    "aqi_estimate": 150,
+    "timestamp": "2026-12-16T16:39:31.775232",
+    "avg_pm25": 64.09,
+    "avg_no2": 13.38,
+    "aqi_estimate": 200,
     "source": "api"
   },
   {
     "city": "Tokyo",
-    "timestamp": "2026-12-16T01:52:19.996983",
-    "avg_pm25": 7.6,
-    "avg_no2": 0.02,
+    "timestamp": "2026-12-16T16:39:32.778209",
+    "avg_pm25": 8.4,
+    "avg_no2": 0.01,
     "aqi_estimate": 50,
     "source": "api"
   }
